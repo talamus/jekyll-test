@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>My Jekyll Site</title>
+    <description>A personal blog built with Jekyll</description>
+    <link>http://0.0.0.0:4000/</link>
+    <atom:link href="http://0.0.0.0:4000/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Sun, 29 Mar 2026 17:22:50 +0000</lastBuildDate>
+    
+    <item>
+      <title>Markdown Tips for Jekyll</title>
+      <description>&lt;p&gt;One of the best things about Jekyll is writing in Markdown instead of fighting with
+a WYSIWYG editor. Here’s a quick reference of what you can do.&lt;/p&gt;
+
+&lt;h2 id=&quot;text-formatting&quot;&gt;Text formatting&lt;/h2&gt;
+
+&lt;p&gt;You can write &lt;strong&gt;bold&lt;/strong&gt;, &lt;em&gt;italic&lt;/em&gt;, and &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;inline code&lt;/code&gt; easily.&lt;/p&gt;
+
+&lt;h2 id=&quot;links-and-images&quot;&gt;Links and images&lt;/h2&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href=&quot;https://jekyllrb.com/docs/&quot;&gt;Link to Jekyll docs&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;Images: &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;![Alt text](/assets/images/example.jpg)&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;code-blocks&quot;&gt;Code blocks&lt;/h2&gt;
+
+&lt;p&gt;Jekyll uses kramdown by default, which supports fenced code blocks:&lt;/p&gt;
+
+&lt;div class=&quot;language-python highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;k&quot;&gt;def&lt;/span&gt; &lt;span class=&quot;nf&quot;&gt;hello&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;():&lt;/span&gt;
+    &lt;span class=&quot;nf&quot;&gt;print&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;sh&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;Hello from Jekyll!&lt;/span&gt;&lt;span class=&quot;sh&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;h2 id=&quot;lists&quot;&gt;Lists&lt;/h2&gt;
+
+&lt;p&gt;Unordered:&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;Item one&lt;/li&gt;
+  &lt;li&gt;Item two&lt;/li&gt;
+  &lt;li&gt;Item three&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Ordered:&lt;/p&gt;
+&lt;ol&gt;
+  &lt;li&gt;First thing&lt;/li&gt;
+  &lt;li&gt;Second thing&lt;/li&gt;
+  &lt;li&gt;Third thing&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;h2 id=&quot;blockquotes&quot;&gt;Blockquotes&lt;/h2&gt;
+
+&lt;blockquote&gt;
+  &lt;p&gt;“The best way to predict the future is to create it.”
+— Peter Drucker&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;h2 id=&quot;tables&quot;&gt;Tables&lt;/h2&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Feature&lt;/th&gt;
+      &lt;th&gt;WordPress&lt;/th&gt;
+      &lt;th&gt;Jekyll&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Database&lt;/td&gt;
+      &lt;td&gt;Yes (MySQL)&lt;/td&gt;
+      &lt;td&gt;No&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Language&lt;/td&gt;
+      &lt;td&gt;PHP&lt;/td&gt;
+      &lt;td&gt;Ruby + Liquid&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Hosting&lt;/td&gt;
+      &lt;td&gt;Requires PHP server&lt;/td&gt;
+      &lt;td&gt;Any static host&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Content format&lt;/td&gt;
+      &lt;td&gt;HTML in database&lt;/td&gt;
+      &lt;td&gt;Markdown files&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;p&gt;That’s it — just write Markdown files and Jekyll handles the rest.&lt;/p&gt;
+</description>
+      <pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
+      <link>http://0.0.0.0:4000/2026/03/28/markdown-tips/</link>
+      <guid isPermaLink="true">http://0.0.0.0:4000/2026/03/28/markdown-tips/</guid>
+      
+      <category>tutorials</category>
+      
+    </item>
+    
+    <item>
+      <title>Hello World — My First Jekyll Post</title>
+      <description>&lt;p&gt;Welcome to my new site built with Jekyll! If you’re reading this, the blog is working.&lt;/p&gt;
+
+&lt;h2 id=&quot;why-jekyll&quot;&gt;Why Jekyll?&lt;/h2&gt;
+
+&lt;p&gt;After years of running WordPress, I wanted to try something different:&lt;/p&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;No database&lt;/strong&gt; — everything is just files&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Version control&lt;/strong&gt; — the whole site lives in Git&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Speed&lt;/strong&gt; — static HTML is as fast as it gets&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Security&lt;/strong&gt; — no PHP, no MySQL, no attack surface&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2 id=&quot;how-this-post-was-created&quot;&gt;How this post was created&lt;/h2&gt;
+
+&lt;p&gt;This is just a Markdown file in the &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;_posts/&lt;/code&gt; directory. The filename follows the
+pattern &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;YYYY-MM-DD-title.md&lt;/code&gt;, and Jekyll does the rest.&lt;/p&gt;
+
+&lt;p&gt;Here’s what the front matter looks like:&lt;/p&gt;
+
+&lt;div class=&quot;language-yaml highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;nn&quot;&gt;---&lt;/span&gt;
+&lt;span class=&quot;na&quot;&gt;layout&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;post&lt;/span&gt;
+&lt;span class=&quot;na&quot;&gt;title&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;Hello&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s&quot;&gt;World&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s&quot;&gt;—&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s&quot;&gt;My&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s&quot;&gt;First&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s&quot;&gt;Jekyll&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s&quot;&gt;Post&quot;&lt;/span&gt;
+&lt;span class=&quot;na&quot;&gt;date&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;2026-03-25&lt;/span&gt;
+&lt;span class=&quot;na&quot;&gt;categories&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;pi&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;general&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;]&lt;/span&gt;
+&lt;span class=&quot;na&quot;&gt;tags&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;pi&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;jekyll&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;nv&quot;&gt;getting-started&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;]&lt;/span&gt;
+&lt;span class=&quot;nn&quot;&gt;---&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;Pretty simple compared to a WordPress database entry!&lt;/p&gt;
+</description>
+      <pubDate>Wed, 25 Mar 2026 00:00:00 +0000</pubDate>
+      <link>http://0.0.0.0:4000/2026/03/25/hello-world/</link>
+      <guid isPermaLink="true">http://0.0.0.0:4000/2026/03/25/hello-world/</guid>
+      
+      <category>general</category>
+      
+    </item>
+    
+  </channel>
+</rss>

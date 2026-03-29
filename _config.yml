@@ -1,0 +1,54 @@
+# ============================================================
+# Site Settings
+# ============================================================
+# These are the WordPress "Settings > General" equivalents.
+
+title: "My Jekyll Site"
+description: "A personal blog built with Jekyll"
+url: "http://localhost:4000"   # Change this to your production URL when deploying
+baseurl: ""                     # Set to "/blog" if hosted at example.com/blog
+
+# Author info — accessible in templates via {{ site.author.name }} etc.
+author:
+  name: "Tero"
+  email: "tero@example.com"
+
+# ============================================================
+# Blog / Permalink Settings
+# ============================================================
+# This is like WordPress Settings > Permalinks.
+# Other options: /:title/ , /:categories/:title/ , /blog/:title/
+permalink: /:year/:month/:day/:title/
+
+# ============================================================
+# Build Settings
+# ============================================================
+markdown: kramdown
+
+# Files/directories to exclude from the generated _site/ output.
+# Similar to .htaccess deny rules — these won't be published.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - TUTORIAL.md
+  - prompt.txt
+  - serve.sh
+  - "*.sh"
+
+# ============================================================
+# Defaults
+# ============================================================
+# Set default front matter values so you don't have to repeat them.
+# Like setting default category/template in WordPress.
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
