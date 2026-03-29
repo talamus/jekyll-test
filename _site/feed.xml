@@ -5,7 +5,7 @@
     <description>A personal blog built with Jekyll</description>
     <link>http://0.0.0.0:4000/</link>
     <atom:link href="http://0.0.0.0:4000/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Sun, 29 Mar 2026 17:22:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Mar 2026 19:57:37 +0000</lastBuildDate>
     
     <item>
       <title>Markdown Tips for Jekyll</title>

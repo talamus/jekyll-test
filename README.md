@@ -88,9 +88,8 @@ cd ~/Git/jekyll-test
 
 ```bash
 podman run --rm \
-  -v "$(pwd):/srv/jekyll:Z" \
-  docker.io/oorabona/jekyll \
-  jekyll build
+  -v "$(pwd):/site:Z" \
+  docker.io/oorabona/jekyll build
 ```
 
 This generates the site into `_site/`.
@@ -99,33 +98,15 @@ This generates the site into `_site/`.
 
 ```bash
 podman run --rm \
-  -v "$(pwd):/srv/jekyll:Z" \
+  -v "$(pwd):/site:Z" \
   -p 4000:4000 \
-  docker.io/oorabona/jekyll \
-  jekyll serve --host 0.0.0.0
+  docker.io/oorabona/jekyll serve --host 0.0.0.0 --watch --force_polling
 ```
 
 Then open **http://localhost:4000** in your browser.
 
 Jekyll watches for file changes and rebuilds automatically — similar to WordPress's
 live editing, but you're editing files in your text editor instead of a web dashboard.
-
-> **Note on `:Z`**: The `:Z` suffix on the volume mount is important for Podman with
-> SELinux. It relabels the content so the container can access it. If you're not using
-> SELinux, you can omit it.
-
-### Tip: create a helper script
-
-Save this as `serve.sh` in your project root:
-
-```bash
-#!/bin/bash
-podman run --rm \
-  -v "$(pwd):/srv/jekyll:Z" \
-  -p 4000:4000 \
-  docker.io/oorabona/jekyll \
-  jekyll serve --host 0.0.0.0 --watch --force_polling
-```
 
 The `--force_polling` flag ensures file-change detection works reliably inside a
 container (inotify doesn't always cross the container boundary).
